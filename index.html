@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joyeux Anniversaire Elise 🎂💖</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #ffe6f2, #ffd6ec);
+      color: #4b2c4e;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-top: 40px;
+      color: #ff66a3;
+      text-shadow: 1px 1px 5px rgba(255, 140, 180, 0.3);
+    }
+
+    .hearts {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      top: 0;
+      left: 0;
+      z-index: -1;
+    }
+
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: pink;
+      transform: rotate(45deg);
+      animation: float 6s infinite ease-in-out;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: pink;
+      border-radius: 50%;
+    }
+
+    .heart::before {
+      top: -10px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: -10px;
+      top: 0;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) rotate(45deg); opacity: 0.8; }
+      100% { transform: translateY(-10vh) rotate(45deg); opacity: 0; }
+    }
+
+    img.photo {
+      width: 280px;
+      height: auto;
+      border-radius: 20px;
+      object-fit: contain;
+      box-shadow: 0 8px 20px rgba(255, 100, 150, 0.3);
+      display: block;
+      margin: 30px auto;
+    }
+
+    .message {
+      max-width: 800px;
+      background: white;
+      margin: 20px auto;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(255, 100, 150, 0.2);
+      line-height: 1.7;
+      font-size: 1.1em;
+      color: #5a2d4a;
+    }
+
+    .signature {
+      margin-top: 20px;
+      font-style: italic;
+      color: #ff66a3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hearts"></div>
+
+  <h1>🎉 Joyeux Anniversaire, Elise 💖</h1>
+
+  <img src="elise.jpg" alt="Elise" class="photo">
+
+  <div class="message">
+    <p>
+      En ce jour si spécial, le monde semble plus doux, le ciel plus rose,  
+      car c’est le jour où une étoile nommée <strong>Elise</strong> est née 🌸.  
+      Ton sourire illumine chaque instant, comme un rayon de soleil dans le cœur des gens.
+    </p>
+
+    <p>
+      <em>“Sous le ciel de ton sourire,  
+      Les fleurs s’inclinent et soupirent,  
+      Ton âme douce comme un poème,  
+      Fait danser l’amour, le vrai, le suprême.”</em> 💕
+    </p>
+
+    <p>
+      Que cette année t’apporte mille petits bonheurs,  
+      des rires sincères, des moments tendres,  
+      et des rêves qui deviennent réalité.  
+      Tu mérites tout ce que la vie peut offrir de plus beau.
+    </p>
+
+    <p>
+      Aujourd’hui, ferme les yeux un instant,  
+      fais un vœu, souffle les bougies…  
+      et souviens-toi que quelqu’un, quelque part,  
+      pense à toi avec un cœur plein d’affection 💌.
+    </p>
+
+    <p class="signature">Avec tout mon cœur,  
+    <br><strong>De la part de ton ami qui t’admire profondément 💖</strong></p>
+  </div>
+
+  <script>
+    // قلوب متحركة
+    const heartsContainer = document.querySelector('.hearts');
+    for(let i=0; i<30; i++){
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = Math.random() * 100 + '%';
+      heart.style.animationDuration = 4 + Math.random() * 4 + 's';
+      heart.style.background = `rgba(255, ${120+Math.random()*50}, ${150+Math.random()*50}, 0.7)`;
+      heartsContainer.appendChild(heart);
+    }
+  </script>
+
+</body>
+</html>
